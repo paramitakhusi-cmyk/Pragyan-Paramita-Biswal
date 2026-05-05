@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>6 Equal Color Parts</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    .grid {
+      height: 100vh;
+      width: 100vw;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+      grid-template-rows: repeat(2, 1fr);    /* 2 equal rows */
+    }
+
+    .cell {
+      /* No gaps so parts are truly equal in size */
+    }
+
+    /* 6 different colors */
+    .c1 { background: #ff4d4d; }
+    .c2 { background: #ffcc00; }
+    .c3 { background: #33cc66; }
+    .c4 { background: #3399ff; }
+    .c5 { background: #9933ff; }
+    .c6 { background: #ff66cc; }
+  </style>
+</head>
+<body>
+  <div class="grid">
+    <div class="cell c1"></div>
+    <div class="cell c2"></div>
+    <div class="cell c3"></div>
+    <div class="cell c4"></div>
+    <div class="cell c5"></div>
+    <div class="cell c6"></div>
+</body>
+</html>
